@@ -6,7 +6,7 @@
     <title>ASA Horizon</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  <style>html, body { margin: 0; height: 100%; overflow: hidden; background: #0d151b; } #unity-container { position: fixed !important; inset: 0 !important; transform: none !important; } #unity-canvas { width: 100vw !important; height: 100vh !important; display: block; outline: none; } #unity-footer { display: none; }</style></head>
+  <style>html, body { margin: 0; height: 100%; overflow: hidden; background: #0d151b; } #unity-container { position: fixed !important; inset: 0 !important; transform: none !important; } #unity-canvas { width: 100vw !important; height: 100vh !important; display: block; outline: none; touch-action: none; } #unity-footer { display: none; }</style></head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
@@ -52,12 +52,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/6d624bb7220be6177d6f325c8a9efd12.loader.js";
+      var loaderUrl = buildUrl + "/55f822d43461cf7ef05b66d0d2694e66.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/38a12fe0dadc60ca5a183ff905331794.data.unityweb",
+        dataUrl: buildUrl + "/292348883cc2ac34436df30fce06a639.data.unityweb",
         frameworkUrl: buildUrl + "/203f56268745a00ef5134a85d8aeabfb.framework.js.unityweb",
-        codeUrl: buildUrl + "/ccfe3a4de00703eef0111091df600f39.wasm.unityweb",
+        codeUrl: buildUrl + "/65bb0041498494a47dafb79ea6273d5e.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "ASA Horizon",
@@ -112,7 +112,7 @@
 
       var script = document.createElement("script");
       script.src = loaderUrl;
-      const dataParts = ["38a12fe0dadc60ca5a183ff905331794.data.unityweb.part0", "38a12fe0dadc60ca5a183ff905331794.data.unityweb.part1", "38a12fe0dadc60ca5a183ff905331794.data.unityweb.part2"];
+      const dataParts = ["292348883cc2ac34436df30fce06a639.data.unityweb.part0", "292348883cc2ac34436df30fce06a639.data.unityweb.part1", "292348883cc2ac34436df30fce06a639.data.unityweb.part2"];
       const fetchPart = (part) => fetch(buildUrl + "/" + part).then((response) => {
         if (!response.ok) throw new Error("Download failed: " + part + " (" + response.status + ")");
         return response.blob();

@@ -52,12 +52,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/3a0a5bc954329d15ac63166c0d717320.loader.js";
+      var loaderUrl = buildUrl + "/6d624bb7220be6177d6f325c8a9efd12.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/4975cba8e47bb707599cabf4f18596b7.data.unityweb",
-        frameworkUrl: buildUrl + "/63f783c77155979b4c6efb5fcfe63c74.framework.js.unityweb",
-        codeUrl: buildUrl + "/e7c0fd7a7b503d0515b11d6dca9dfd02.wasm.unityweb",
+        dataUrl: buildUrl + "/38a12fe0dadc60ca5a183ff905331794.data.unityweb",
+        frameworkUrl: buildUrl + "/203f56268745a00ef5134a85d8aeabfb.framework.js.unityweb",
+        codeUrl: buildUrl + "/ccfe3a4de00703eef0111091df600f39.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "ASA Horizon",
@@ -112,7 +112,7 @@
 
       var script = document.createElement("script");
       script.src = loaderUrl;
-      const dataParts = ["4975cba8e47bb707599cabf4f18596b7.data.unityweb.part0", "4975cba8e47bb707599cabf4f18596b7.data.unityweb.part1", "4975cba8e47bb707599cabf4f18596b7.data.unityweb.part2"];
+      const dataParts = ["38a12fe0dadc60ca5a183ff905331794.data.unityweb.part0", "38a12fe0dadc60ca5a183ff905331794.data.unityweb.part1", "38a12fe0dadc60ca5a183ff905331794.data.unityweb.part2"];
       const fetchPart = (part) => fetch(buildUrl + "/" + part).then((response) => {
         if (!response.ok) throw new Error("Download failed: " + part + " (" + response.status + ")");
         return response.blob();
